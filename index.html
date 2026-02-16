@@ -1,0 +1,206 @@
+﻿<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍨 IceCream Shop - Sabores Únicos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script>
+        // Configuración de colores personalizados de tu marca en Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'helado-rosa': '#9333EA',
+                        'helado-morado': '#A78BFA',
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body { font-family: 'Poppins', sans-serif; }
+
+    /* Animación personalizada para las tarjetas */
+    @keyframes floatUp {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(-5px); }
+    }
+
+    .product-card-hover:hover {
+        animation: floatUp 0.4s ease-out forwards;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+
+    .btn-pulse:hover {
+        animation: heartbeat 1.5s infinite;
+    }
+</style>
+</head>
+<body class="bg-violet-40 text-slate-800">
+
+    <header class="bg-helado-morado text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="logo">
+                <a href="#" class="block">
+                    <h1 class="text-2xl font-bold">IceCream Shop 🍨</h1>
+                    <p class="text-xs text-pink-200 uppercase tracking-widest">Sabores Únicos</p>
+                </a>
+            </div>
+            
+            <nav>
+                <ul class="hidden md:flex space-x-8 font-medium">
+                    <li><a href="#products" class="hover:text-helado-rosa transition-colors">Productos</a></li>
+                    <li><a href="#purchase-form" class="hover:text-helado-rosa transition-colors">Comprar</a></li>
+                    <li><a href="#contact-info" class="hover:text-helado-rosa transition-colors">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-10">
+        
+        <section id="products" class="mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-helado-morado mb-10 border-b-4 border-helado-rosa inline-block w-full pb-4">
+                Nuestros Sabores Estrella
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <article class="product-card-hover bg-white border-2 border-helado-rosa rounded-xl overflow-hidden shadow-lg flex flex-col hover:shadow-2xl transition-shadow">
+                    <img src="images/chocolate.jpg" alt="Helado de chocolate" class="w-full h-64 object-cover">
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-helado-morado mb-2">Chocolate Intenso 🍫</h3>
+                            <p class="text-gray-600 mb-4">Cremoso helado de cacao puro.</p>
+                        </div>
+                        <span class="text-2xl font-bold text-helado-rosa">$3.50</span>
+                    </div>
+                </article>
+
+                <article class="product-card-hover bg-white border-2 border-helado-rosa rounded-xl overflow-hidden shadow-lg flex flex-col hover:shadow-2xl transition-shadow">
+                    <img src="images/vainilla.jpg" alt="Helado de vainilla" class="w-full h-64 object-cover">
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-helado-morado mb-2">Vainilla Clásica ✨</h3>
+                            <p class="text-gray-600 mb-4">Suave y aromático, con vainilla natural.</p>
+                        </div>
+                        <span class="text-2xl font-bold text-helado-rosa">$3.00</span>
+                    </div>
+                </article>
+
+                <article class="product-card-hover bg-white border-2 border-helado-rosa rounded-xl overflow-hidden shadow-lg flex flex-col hover:shadow-2xl transition-shadow">
+                    <img src="images/fresa.jpg" alt="Helado de fresa" class="w-full h-64 object-cover">
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-helado-morado mb-2">Fresa Tentación 🍓</h3>
+                            <p class="text-gray-600 mb-4">Sabor refrescante con trozos de fresas.</p>
+                        </div>
+                        <span class="text-2xl font-bold text-helado-rosa">$3.75</span>
+                    </div>
+                </article>
+
+                <article class="product-card-hover bg-white border-2 border-helado-rosa rounded-xl overflow-hidden shadow-lg flex flex-col hover:shadow-2xl transition-shadow">
+                    <img src="images/menta.jpg" alt="Helado de menta" class="w-full h-64 object-cover">
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-helado-morado mb-2">Menta Chocolate 🍃</h3>
+                            <p class="text-gray-600 mb-4">Aromático y frescco, con trozos de chocolate.</p>
+                        </div>
+                        <span class="text-2xl font-bold text-helado-rosa">$4.00</span>
+                    </div>
+                </article>
+
+                <article class="product-card-hover bg-white border-2 border-helado-rosa rounded-xl overflow-hidden shadow-lg flex flex-col hover:shadow-2xl transition-shadow">
+                    <img src="images/café.jpg" alt="Helado de café" class="w-full h-64 object-cover">
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-helado-morado mb-2">Café Espresso ☕</h3>
+                            <p class="text-gray-600 mb-4">Intenso sabor a café recien hecho.</p>
+                        </div>
+                        <span class="text-2xl font-bold text-helado-rosa">$3.90</span>
+                    </div>
+                </article>
+
+                <article class="product-card-hover bg-white border-2 border-helado-rosa rounded-xl overflow-hidden shadow-lg flex flex-col hover:shadow-2xl transition-shadow">
+                    <img src="images/morazul.jpg" alt="Helado de mora azul" class="w-full h-64 object-cover">
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-helado-morado mb-2">Mora Azul 🫐</h3>
+                            <p class="text-gray-600 mb-4">Sabor único y vibrante a mora azul.</p>
+                        </div>
+                        <span class="text-2xl font-bold text-helado-rosa">$5.00</span>
+                    </div>
+                </article>
+
+                </div>
+        </section>
+
+        <hr class="border-t-2 border-helado-rosa my-12">
+
+        <section id="purchase-form" class="max-w-xl mx-auto bg-pink-50 p-8 rounded-2xl shadow-inner border border-pink-100">
+            <h2 class="text-2xl font-bold text-helado-morado text-center mb-6">Realiza tu Pedido</h2>
+            
+            <form id="main-form" class="space-y-4" novalidate>
+                <div>
+                    <label class="block font-semibold mb-1">Sabor del Helado:</label>
+                    <select id="flavor" class="w-full p-2 border border-helado-morado rounded-md focus:ring-2 focus:ring-helado-rosa outline-none" required>
+                        <option value="" disabled selected>Selecciona un sabor</option>
+                        <option value="chocolate">Chocolate</option>
+                        <option value="vainilla">Vainilla</option>
+                        <option value="fresa">Fresa</option>
+                        <option value="menta">Menta</option>
+                        <option value="cafe">Café</option>
+                        <option value="mora azul">Mora Azul</option>
+                        </select>
+                </div>
+
+		<div>
+		    <label for="nombre" class="block font-semibold mb-1 text-sm">Nombre y Apellido:</label>
+		    <input type="text" id="nombre" class="w-full p-2 border border-helado-morado rounded-md focus:ring-2 focus:ring-helado-rosa outline-none" placeholder="Escriba su nombre" required>
+		</div>
+
+		<div>
+		    <label for="email" class="block font-semibold mb-1 text-sm">Correo Electrónico:</label>
+		    <input type="email" id="email" class="w-full p-2 border border-helado-morado rounded-md focus:ring-2 focus:ring-helado-rosa outline-none" placeholder="name@email.com" required>
+		</div>
+
+		<div>
+		    <label for="phone" class="block font-semibold mb-1 text-sm">Número Telefónico:</label>
+		    <input type="tel" id="phone" maxlength="11" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" class="w-full p-2 border border-helado-morado rounded-md focus:ring-2 focus:ring-helado-rosa outline-none" placeholder="04121234567" required>
+		</div>
+
+		<button type="submit" class="btn-pulse w-full bg-helado-morado hover:bg-helado-rosa text-white font-bold py-3 rounded-md shadow-md transition-colors duration-500 active:scale-95">
+   		 ¡Comprar Ahora!
+		</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="contact-info" class="bg-helado-morado text-white py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <section>
+                <h3 class="text-helado-rosa font-bold text-lg mb-4 text-center md:text-left">📍 Contacto</h3>
+                <p class="text-sm">Calle del Sabor, Av. Sweet-123</p>
+                <p class="text-sm">Tel: 0412-1234567</p>
+            </section>
+
+            <section class="text-center">
+                <h3 class="text-helado-rosa font-bold text-lg mb-4">📱 Síguenos</h3>
+                <div class="flex justify-center space-x-4">
+                    <a href="#" class="hover:text-helado-rosa">Facebook</a>
+                    <a href="#" class="hover:text-helado-rosa">Instagram</a>
+                </div>
+            </section>
+
+            <section class="text-center md:text-right">
+                <p class="text-xs opacity-60 mt-10 md:mt-0">&copy; 2026 IceCream Shop 🍨. Todos los derechos reservados.</p>
+            </section>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
